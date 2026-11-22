@@ -1,0 +1,141 @@
+:root{--navy:#0D1B2A;--navy-2:#172f43;--green:#1E5E3E;--blue:#0077B6;--sand:#E6D7B8;--off:#F7F7F4;--ink:#16222e;--muted:#52606b;--line:#d7d9d8;--white:#fff}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:128px}
+body{margin:0;background:var(--off);color:var(--ink);font-family:Inter,Arial,sans-serif;line-height:1.57}
+[hidden]{display:none!important}
+a{color:inherit}
+button,input,select{font:inherit}
+button,a,input,select{outline-offset:4px}
+:focus-visible{outline:3px solid #0077B6;outline-offset:3px}
+.skip-link{position:absolute;left:-999px;top:0;z-index:1000;padding:10px 16px;background:#fff;color:var(--navy);font-weight:800}
+.skip-link:focus{left:16px;top:16px}
+h1,h2,h3,h4,p{margin-top:0}
+h1,h2,h3,h4{font-family:'Bebas Neue',Impact,sans-serif;line-height:.99;letter-spacing:.75px;font-weight:400}
+.site-header{position:sticky;z-index:50;top:0;display:flex;align-items:center;justify-content:space-between;min-height:112px;padding:10px 5vw;background:rgba(247,247,244,.98);border-bottom:1px solid var(--line);gap:16px}
+.logo-brand{display:flex;align-items:center;flex:0 1 480px;width:min(480px,39vw);height:92px;min-width:0}
+.logo-brand img{display:block;width:100%;height:100%;object-fit:contain;object-position:left center}
+.site-nav{display:flex;align-items:center;justify-content:flex-end;gap:20px;flex:1;min-width:0}
+.site-nav a{font-size:13px;font-weight:800;text-decoration:none;color:var(--navy);white-space:nowrap}
+.site-nav a:not(.join):hover,.site-nav a[aria-current="page"]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:8px}
+.site-nav .join{background:var(--navy);color:#fff;padding:10px 16px;border-radius:4px}
+.menu-toggle{display:none;align-items:center;gap:9px;justify-content:center;background:transparent;color:var(--navy);border:2px solid var(--navy);padding:9px 12px;border-radius:4px;font-weight:800;cursor:pointer}
+.eyebrow{font-size:11px;letter-spacing:2.4px;font-weight:900;color:var(--green);margin:0 0 12px;text-transform:uppercase}
+.eyebrow.light{color:var(--sand)}
+.button{display:inline-flex;align-items:center;justify-content:center;gap:12px;font-size:13px;font-weight:900;text-decoration:none;padding:14px 22px;border-radius:4px;border:2px solid transparent;transition:transform .15s,background .15s}
+.button:hover{transform:translateY(-1px)}
+.button.sand{background:var(--sand);color:var(--navy)}
+.button.dark-button{background:var(--navy);color:#fff}
+.hero{background:var(--navy);color:#fff;overflow:hidden}
+.hero-inner{max-width:1570px;margin:auto;min-height:570px;padding:77px 7vw 80px;display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:5vw}
+.hero-copy{max-width:750px;position:relative;z-index:2}
+.hero h1{font-size:clamp(74px,8vw,128px);line-height:.87;color:#fff;letter-spacing:1.8px;margin:0 0 27px}
+.hero h1 span{color:var(--sand)}
+.hero-lead{font-size:clamp(20px,2vw,26px);line-height:1.4;font-weight:700;max-width:640px;margin-bottom:14px}
+.hero-desc{font-size:15px;max-width:630px;color:#d7e0e7;margin-bottom:30px}
+.hero-graphic{min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:14px 10px;position:relative}
+.hero-court{width:min(100%,450px);aspect-ratio:1.5;transform:perspective(750px) rotateX(18deg) rotateZ(-8deg);border:17px solid #3c4c56;background:repeating-linear-gradient(90deg,#b8a983,#b8a983 35px,#cdbd98 35px,#cdbd98 70px);box-shadow:20px 24px 0 #09131c,0 35px 75px #0009;position:relative;border-radius:7px;overflow:hidden}
+.court-inner{position:absolute;inset:15px;border:3px solid rgba(255,255,255,.48)}
+.ball{position:absolute;display:block;border-radius:50%;box-shadow:inset -10px -11px 17px #0006,5px 8px 10px #0005}
+.ball-one{width:58px;height:58px;background:#1e5e3e;left:25%;top:45%}
+.ball-two{width:58px;height:58px;background:#2c83aa;right:23%;top:38%}
+.ball-pallino{width:24px;height:24px;background:#fafaf4;left:55%;top:60%;box-shadow:inset -3px -4px 4px #0003,4px 6px 8px #0003}
+.graphic-caption{font-family:'Bebas Neue',Impact,sans-serif;letter-spacing:3px;font-size:19px;color:#e6d7b8;margin-top:54px;text-align:center}
+.county-overview,.directory-section{max-width:1580px;margin:auto;padding:76px 7vw}
+.section-top,.directory-heading{display:flex;align-items:end;justify-content:space-between;gap:48px;margin-bottom:28px}
+h2{font-size:clamp(43px,5vw,76px);color:var(--navy);margin:0}
+.section-intro{max-width:360px;font-size:14px;color:var(--muted);margin:0 0 6px}
+.county-tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.county-tiles a{display:flex;flex-direction:column;min-height:188px;position:relative;overflow:hidden;background:#fff;border:1px solid #dae0df;border-top:5px solid var(--blue);padding:23px;text-decoration:none;box-shadow:0 7px 18px rgba(13,27,42,.045)}
+.county-tiles a:hover{border-top-color:var(--green);box-shadow:0 9px 28px rgba(13,27,42,.1)}
+.tile-number{font-family:'Bebas Neue',Impact,sans-serif;color:var(--blue);font-size:27px;line-height:1;margin-bottom:9px}
+.county-tiles strong{font-family:'Bebas Neue',Impact,sans-serif;font-size:clamp(25px,2.8vw,36px);letter-spacing:.5px;line-height:.95;color:var(--navy);font-weight:400;margin-bottom:15px}
+.county-tiles small{font-size:11px;color:var(--muted);font-weight:700;margin-top:auto}
+.tile-arrow{position:absolute;right:21px;top:17px;font-size:22px;color:var(--green)}
+.directory-section{padding-top:30px}
+.data-note{max-width:400px;margin:0 0 6px;color:#485761;font-size:13px;border-left:3px solid var(--green);padding-left:15px}
+.filters{display:grid;grid-template-columns:minmax(210px,1.5fr) minmax(170px,1fr) minmax(160px,1fr) auto;align-items:end;gap:15px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:20px;box-shadow:0 8px 25px #0d1b2a0b}
+.filters label{display:block;font-size:12px;font-weight:900;color:var(--navy)}
+.filters input,.filters select{display:block;width:100%;min-height:48px;margin-top:7px;padding:12px 14px;border:1px solid #a9b4bd;border-radius:4px;color:var(--navy);font-weight:500;background:#fff}
+.filters .field-wrap{display:flex;align-items:center;position:relative}
+.filters .field-wrap svg{position:absolute;left:14px;top:22px;color:#435867;pointer-events:none}
+.filters .field-wrap input{padding-left:42px}
+.filters .clear-filters{min-height:48px;padding:10px 16px;border:1px solid var(--navy);background:#fff;color:var(--navy);border-radius:4px;font-size:12px;font-weight:900;cursor:pointer}
+.results-status{margin:16px 0 32px;font-size:13px;font-weight:700;color:#4c5e69}
+.county-section{scroll-margin-top:132px;padding:0 0 42px;margin:0 0 48px;border-bottom:1px solid var(--line)}
+.county-section-heading{display:flex;align-items:end;justify-content:space-between;gap:18px;padding:0 0 16px;border-bottom:2px solid var(--navy);margin-bottom:22px}
+.county-kicker{font-size:10px;letter-spacing:2px;font-weight:900;color:var(--green)}
+h3{font-size:clamp(36px,4vw,54px);color:var(--navy);margin:4px 0 0}
+.section-count{font-size:12px;font-weight:800;color:var(--muted);padding:7px 12px;border-radius:30px;background:#e8eceb;white-space:nowrap;margin-bottom:3px}
+.court-list{display:grid;gap:18px}
+.court-card{display:grid;grid-template-columns:minmax(260px,.81fr) minmax(0,1.19fr);background:#fff;border:1px solid #e0e4e3;border-radius:8px;overflow:hidden;box-shadow:0 8px 25px rgba(13,27,42,.05);min-width:0}
+.listing-gallery{background:#e9e2d4;min-width:0;min-height:340px;display:flex;flex-direction:column;position:relative;overflow:hidden}
+.listing-gallery.photo-pending{justify-content:center;align-items:center;background:#ebebe4;gap:20px}
+.pending-photo-graphic{width:min(65%,250px);aspect-ratio:1.9;position:relative;border:7px solid #75816f;background:repeating-linear-gradient(90deg,#dac8a8 0 20px,#d3bd97 20px 40px);transform:perspective(700px) rotateX(16deg) rotate(-8deg);box-shadow:12px 12px 0 #c2c4b8}
+.pending-photo-graphic span{position:absolute;border-radius:50%}
+.pending-photo-graphic .bocce-a{width:32px;height:32px;left:28%;top:35%;background:#1e5e3e;box-shadow:inset -6px -6px 8px #0003}
+.pending-photo-graphic .bocce-b{width:32px;height:32px;right:27%;bottom:30%;background:#2c83aa;box-shadow:inset -6px -6px 8px #0003}
+.pending-photo-graphic .pallino{width:15px;height:15px;left:53%;top:60%;background:#fff}
+.pending-caption{font-size:10px;letter-spacing:2px;font-weight:900;color:#55636b;text-align:center;padding:0 15px}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:1fr 95px;gap:6px;width:100%;height:100%;min-height:340px}
+.gallery-grid .photo-tile{background:#ddd;border:0;padding:0;cursor:zoom-in;overflow:hidden;min-width:0}
+.gallery-grid .feature-photo{grid-column:1/-1;grid-row:1}
+.gallery-grid .photo-tile img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .2s}
+.gallery-grid .photo-tile:hover img{transform:scale(1.025)}
+.gallery-grid .photo-tile.photo-error{position:relative;background:#dfe3df}
+.gallery-grid .photo-tile.photo-error::after{content:'Photo unavailable';position:absolute;inset:0;display:grid;place-items:center;font-size:12px;color:#49545a;font-weight:900}
+.gallery-grid .photo-tile.photo-error img{display:none}
+.court-card-body{padding:28px 31px;min-width:0}
+.card-heading{display:flex;gap:16px;align-items:flex-start;justify-content:space-between;margin-bottom:23px}
+.card-eyebrow{font-size:10px;letter-spacing:1.6px;font-weight:900;color:var(--green);text-transform:uppercase}
+h4{font-size:clamp(33px,3vw,48px);color:var(--navy);margin:7px 0 0;line-height:.95}
+.court-badge{display:flex;flex-direction:column;align-items:center;justify-content:center;border:1px solid #d0dcd6;background:#eef4ef;min-width:66px;min-height:64px;padding:9px;flex-shrink:0;border-radius:5px}
+.court-badge strong{font-family:'Bebas Neue',Impact,sans-serif;color:var(--green);font-size:33px;line-height:.9}
+.court-badge span{font-size:9px;font-weight:900;color:var(--navy)}
+.court-meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 25px;margin:0}
+.meta-item{min-width:0}
+.court-meta dt{font-size:10px;font-weight:900;letter-spacing:1px;text-transform:uppercase;color:#57707e;margin-bottom:3px}
+.court-meta dd{font-size:13px;font-weight:700;color:var(--navy);margin:0;overflow-wrap:anywhere}
+.court-note{font-size:12px;color:#4c5d64;margin:21px 0 0;border-left:3px solid var(--sand);padding-left:13px}
+.card-actions{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-top:24px}
+.card-actions .button{padding:11px 16px;font-size:12px}
+.source-link{font-size:12px;font-weight:800;color:var(--green);text-decoration:underline;text-underline-offset:3px}
+.empty-state{min-height:165px;background:#fff;border:1px dashed #aab7b6;border-radius:7px;padding:30px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+.empty-icon{color:var(--green);font-size:24px;font-weight:900;margin-bottom:10px}
+.empty-state strong{font-size:16px;color:var(--navy)}
+.empty-state p{margin:6px 0 0;font-size:13px;color:#4f616c;max-width:660px}
+.directory-footer{display:flex;align-items:center;justify-content:space-between;gap:40px;background:var(--sand);padding:32px 38px;border-radius:8px}
+.directory-footer strong{font-family:'Bebas Neue',Impact,sans-serif;color:var(--navy);font-size:30px;font-weight:400}
+.directory-footer p{font-size:13px;max-width:720px;margin:5px 0 0}
+footer{background:var(--navy);color:#fff;padding:27px 7vw;display:flex;align-items:center;justify-content:space-between;gap:24px;font-size:12px}
+footer b{font-family:'Bebas Neue',Impact,sans-serif;font-size:25px;font-weight:400}
+.photo-dialog{position:fixed;max-width:min(90vw,1100px);max-height:90vh;padding:14px 14px 10px;border:0;background:#fff;border-radius:8px;box-shadow:0 25px 70px #0005}
+.photo-dialog::backdrop{background:#061523e6}
+.photo-dialog img{display:block;max-width:100%;max-height:76vh;object-fit:contain;margin:auto}
+.photo-dialog p{font-size:12px;margin:10px 44px 0 0}
+.close-photo{position:absolute;right:8px;top:8px;background:#fff;color:var(--navy);border:2px solid #ccc;border-radius:100%;width:39px;height:39px;font-size:25px;cursor:pointer;z-index:2}
+@media(max-width:1280px){.site-nav{gap:14px}.site-nav a{font-size:12px}.logo-brand{width:min(420px,37vw);flex-basis:420px}}
+@media(max-width:1100px){.site-header{min-height:88px;padding:8px 4vw;flex-wrap:wrap}.logo-brand{width:min(380px,70vw);flex-basis:380px;height:74px}.menu-toggle{display:flex;margin-left:auto}.site-nav{display:none;flex:1 0 100%;flex-direction:column;align-items:stretch;gap:0;margin:0;padding-bottom:12px}.site-nav.open{display:flex}.site-nav a{font-size:14px;padding:12px 7px;border-top:1px solid var(--line)}.site-nav .join{text-align:center;margin-top:7px}.hero-inner{gap:35px;min-height:500px}.hero h1{font-size:clamp(60px,9vw,105px)}.county-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.filters{grid-template-columns:1.2fr 1fr}.court-card{grid-template-columns:.9fr 1.1fr}.court-meta{gap:12px 18px}}
+@media(max-width:760px){html{scroll-padding-top:90px}.hero-inner{grid-template-columns:1fr;padding:67px 6vw 52px}.hero h1{font-size:clamp(64px,12vw,92px)}.hero-graphic{padding:4px 0}.hero-court{width:min(75%,360px)}.graphic-caption{margin-top:37px}.county-overview,.directory-section{padding:52px 6vw}.directory-section{padding-top:12px}.section-top,.directory-heading{display:block}.section-intro,.data-note{margin-top:12px}.court-card{grid-template-columns:1fr}.listing-gallery{min-height:255px}.gallery-grid{min-height:255px}.court-card-body{padding:25px}.filters{grid-template-columns:1fr 1fr}.search-field{grid-column:1/-1}.directory-footer{flex-direction:column;align-items:flex-start}.site-header{padding:7px 4vw}.logo-brand{width:min(325px,70vw);height:64px;flex-basis:325px}footer{flex-wrap:wrap}}
+@media(max-width:500px){h2{font-size:49px}.site-header{min-height:76px}.logo-brand{width:min(265px,67vw);flex-basis:265px;height:56px}.menu-toggle{padding:7px 9px;font-size:12px}.hero-inner{padding:56px 6vw 48px}.hero h1{font-size:clamp(59px,15vw,76px)}.hero-lead{font-size:20px}.hero-desc{font-size:14px}.hero-court{width:min(80%,310px)}.county-tiles{grid-template-columns:1fr 1fr;gap:10px}.county-tiles a{padding:18px 14px;min-height:165px}.county-tiles strong{font-size:28px}.tile-arrow{right:12px;top:14px}.filters{grid-template-columns:1fr}.search-field{grid-column:auto}.county-section-heading{align-items:start;flex-direction:column;gap:6px}.section-count{margin-bottom:0}.listing-gallery{min-height:220px}.gallery-grid{min-height:220px;grid-template-rows:1fr 64px}.court-meta{grid-template-columns:1fr 1fr;gap:15px 12px}.court-card-body{padding:22px 18px}.card-heading h4{font-size:37px}.card-actions{align-items:stretch;flex-direction:column;gap:12px}.card-actions .button{text-align:center}.directory-footer{padding:24px 20px}.directory-footer .button{width:100%;text-align:center}.directory-footer strong{font-size:26px}footer{flex-direction:column;align-items:flex-start}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button,.gallery-grid img{transition:none}}
+
+.gallery-grid.count-1{grid-template-rows:1fr}.gallery-grid.count-1 .feature-photo{grid-row:1/-1}
+
+/* Document-populated court listing: gallery, information and address-pin map. */
+.court-card {grid-template-columns:minmax(210px,.7fr) minmax(330px,1.15fr) minmax(255px,.77fr);align-items:stretch}
+.court-card-body {padding:25px 27px}
+.court-meta {grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 18px}
+.address-meta {grid-column:1/-1}
+.address-link {color:#005c89;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.address-link:hover,.address-link:focus-visible {color:#003b61}
+.court-review-note {border-left:4px solid #b16a23;background:#fff4df;padding:10px 12px;font-size:12px;font-weight:650;color:#4f3718}
+.source-pages {font-size:11px;color:#55646d;align-self:center}
+.listing-map {display:flex;flex-direction:column;min-width:0;background:#f0f3f1;border-left:1px solid #dce2df}
+.map-title {padding:16px 17px 9px;display:flex;flex-direction:column;gap:4px}
+.map-title strong {font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--navy)}
+.map-title span {font-size:11px;color:#435561}
+.listing-map iframe {display:block;width:100%;height:100%;min-height:335px;flex:1;border:0;background:#dee4df}
+.map-fallback {display:block;padding:12px 16px;font-size:12px;font-weight:800;color:#005c89;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:1230px){.court-card{grid-template-columns: minmax(200px,.73fr) minmax(0,1.27fr)}.listing-map{grid-column:1/-1;border-left:0;border-top:1px solid #dce2df}.listing-map iframe{height:280px;min-height:280px;flex:auto}.map-title{padding-top:13px}.court-card-body{padding:24px}}
+@media(max-width:730px){.court-card{grid-template-columns:1fr}.court-meta{grid-template-columns:repeat(2,minmax(0,1fr))}.listing-map iframe{height:240px;min-height:240px}.listing-gallery{min-height:215px}.listing-map{grid-column:auto}}
+@media(max-width:420px){.court-meta{grid-template-columns:1fr}.court-meta .address-meta{grid-column:auto}}

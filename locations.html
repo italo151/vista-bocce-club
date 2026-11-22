@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0D1B2A">
+  <meta name="description" content="Browse bocce court locations in Orange, Los Angeles, San Diego and Riverside counties. Explore addresses, court types, playing surfaces, court counts and photos as locations are verified.">
+  <title>Find Bocce Courts | Vista Bocce Club</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="locations.css">
+  <script src="courts-data.js" defer></script>
+  <script src="locations.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to locations</a>
+<header class="site-header">
+  <a class="logo-brand" href="https://vistabocceclub.com/" aria-label="Vista Bocce Club homepage"><img src="assets/vista-bocce-club-horizontal-logo.png" alt="Vista Bocce Club"></a>
+  <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">Menu <span aria-hidden="true">☰</span></button>
+  <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+    <a href="https://vistabocceclub.com/#play">Play</a>
+    <a href="https://vistabocceclub.com/#events">Events</a>
+    <a href="https://vistabocceclub.com/#courts">Courts</a>
+    <a href="#directory" aria-current="page">Find Courts</a>
+    <a href="https://vistabocceclub.com/ten10.html">10/10</a>
+    <a href="https://vistabocceclub.com/#about">About</a>
+    <a href="https://vistabocceclub.com/#sponsors">Sponsors</a>
+    <a class="join" href="https://vistabocceclub.com/#join">Join</a>
+  </nav>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="page-title">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow light">SOUTHERN CALIFORNIA · COURT DIRECTORY</p>
+        <h1 id="page-title">FIND YOUR<br><span>NEXT COURT.</span></h1>
+        <p class="hero-lead">18 documented bocce locations across San Diego, Orange and Los Angeles counties, with a growing Riverside County section.</p>
+        <p class="hero-desc">Browse by county, search for a park, city, address and explore court dimensions, playing surfaces, court photographs, listed schedules, directions and location maps.</p>
+        <a class="button sand" href="#directory">Explore court locations <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-graphic" aria-hidden="true">
+        <div class="hero-court"><div class="court-inner"></div><div class="ball ball-one"></div><div class="ball ball-two"></div><div class="ball ball-pallino"></div></div>
+        <div class="graphic-caption">COURTS · COMMUNITY · COMPETITION</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="county-overview" aria-labelledby="browse-heading">
+    <div class="section-top"><div><p class="eyebrow">FIND A PLACE TO PLAY</p><h2 id="browse-heading">BROWSE BY COUNTY.</h2></div><p class="section-intro">Four county sections. Court records from our source document. Select a county to jump to its listings.</p></div>
+    <div class="county-tiles" id="county-links">
+      <a href="#orange-county"><span class="tile-number">01</span><strong>ORANGE<br>COUNTY</strong><small id="count-orange">Gathering locations</small><span class="tile-arrow" aria-hidden="true">↗</span></a>
+      <a href="#los-angeles-county"><span class="tile-number">02</span><strong>LOS ANGELES<br>COUNTY</strong><small id="count-los-angeles">Gathering locations</small><span class="tile-arrow" aria-hidden="true">↗</span></a>
+      <a href="#san-diego-county"><span class="tile-number">03</span><strong>SAN DIEGO<br>COUNTY</strong><small id="count-san-diego">Gathering locations</small><span class="tile-arrow" aria-hidden="true">↗</span></a>
+      <a href="#riverside-county"><span class="tile-number">04</span><strong>RIVERSIDE<br>COUNTY</strong><small id="count-riverside">Gathering locations</small><span class="tile-arrow" aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+
+  <section id="directory" class="directory-section" aria-labelledby="directory-heading">
+    <div class="directory-heading"><div><p class="eyebrow">THE DIRECTORY</p><h2 id="directory-heading">COURT LOCATIONS.</h2></div><p class="data-note">Based on the supplied BOCCE COURTS document. Listed hours, access rules and surfaces are not independently verified; contact venues before travel. Maps pin the searched address, not necessarily the court entrance.</p></div>
+    <div class="filters" role="search" aria-label="Filter court listings">
+      <label class="search-field" for="court-search">Search listings
+        <span class="field-wrap"><svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg><input id="court-search" type="search" placeholder="Court name, city, or address" autocomplete="off"></span>
+      </label>
+      <label for="county-filter">County
+        <select id="county-filter"><option value="all">All four counties</option><option value="Orange County">Orange County</option><option value="Los Angeles County">Los Angeles County</option><option value="San Diego County">San Diego County</option><option value="Riverside County">Riverside County</option></select>
+      </label>
+      <label for="surface-filter">Playing surface
+        <select id="surface-filter"><option value="all">All surface types</option></select>
+      </label>
+      <button class="clear-filters" id="clear-filters" type="button">Clear filters</button>
+    </div>
+    <p class="results-status" id="results-status" role="status" aria-live="polite">Loading court locations…</p>
+    <div id="all-counties">
+      <section class="county-section" id="orange-county" aria-labelledby="heading-orange"><div class="county-section-heading"><div><span class="county-kicker">01 · ORANGE COUNTY</span><h3 id="heading-orange">Orange County</h3></div><span class="section-count" data-county-count="Orange County"></span></div><div class="court-list" data-county-list="Orange County"></div></section>
+      <section class="county-section" id="los-angeles-county" aria-labelledby="heading-la"><div class="county-section-heading"><div><span class="county-kicker">02 · LOS ANGELES COUNTY</span><h3 id="heading-la">Los Angeles County</h3></div><span class="section-count" data-county-count="Los Angeles County"></span></div><div class="court-list" data-county-list="Los Angeles County"></div></section>
+      <section class="county-section" id="san-diego-county" aria-labelledby="heading-sd"><div class="county-section-heading"><div><span class="county-kicker">03 · SAN DIEGO COUNTY</span><h3 id="heading-sd">San Diego County</h3></div><span class="section-count" data-county-count="San Diego County"></span></div><div class="court-list" data-county-list="San Diego County"></div></section>
+      <section class="county-section" id="riverside-county" aria-labelledby="heading-riverside"><div class="county-section-heading"><div><span class="county-kicker">04 · RIVERSIDE COUNTY</span><h3 id="heading-riverside">Riverside County</h3></div><span class="section-count" data-county-count="Riverside County"></span></div><div class="court-list" data-county-list="Riverside County"></div></section>
+    </div>
+    <div class="directory-footer"><div><strong>HAVE A COURT WE SHOULD LIST?</strong><p>This directory starts with 18 venues from the supplied court document. Photographs are available for 10 of these venues. We will add remaining photographs and Riverside County records as they become available.</p></div><a class="button dark-button" href="https://vistabocceclub.com/#join">Contact Vista Bocce Club</a></div>
+  </section>
+</main>
+<footer><b>VISTA BOCCE CLUB</b><span>Bocce. Competition. Community.</span><span>Brengle Terrace Park · Vista, California</span></footer>
+<dialog id="photo-dialog" class="photo-dialog" aria-label="Court photo viewer"><button type="button" id="close-photo" class="close-photo" aria-label="Close photo">×</button><img id="photo-expanded" alt=""><p id="photo-caption"></p></dialog>
+</body>
+</html>
