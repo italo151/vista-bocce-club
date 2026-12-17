@@ -1,8 +1,8 @@
 /**
  * Vista Bocce Club court directory — PHOTO REVIEW CANDIDATE.
  * 18 venues / 42 courts transcribed from BOCCE COURTS_261117_181757.docx.
- * 10 submitted user photographs matched by upload filename; no photo geography inferred beyond filenames.
- * 8 venue photos pending. No Riverside venues in source document.
+ * 14 submitted user photographs matched by upload filename; no photo geography inferred beyond filenames.
+ * 4 venue photos pending. No Riverside venues in source document.
  * Source schedules, access, surfaces, and parking fees have NOT been independently verified.
  * Two source address anomalies corrected using City of Vista / City of Encinitas park directories.
  * Map embeds pin geocoded venue addresses and may not mark the precise court entrance.
@@ -263,7 +263,12 @@ window.VBC_COURTS = [
     "parkHours": "Daily, sunrise–sunset",
     "club": "",
     "access": "Listed as public courts; check local schedules and rules before visiting",
-    "photos": [],
+    "photos": [
+      {
+        "src": "assets/courts/lantern-bay-park.jpg",
+        "alt": "Lantern Bay Park bocce courts overlooking the coast in Dana Point, California"
+      }
+    ],
     "sourceUrl": "",
     "documentPages": "10",
     "addressNote": ""
@@ -329,7 +334,12 @@ window.VBC_COURTS = [
     "parkHours": "Daily, sunrise–10 PM",
     "club": "",
     "access": "Listed as public courts; check local schedules and rules before visiting",
-    "photos": [],
+    "photos": [
+      {
+        "src": "assets/courts/peppertree-park.jpg",
+        "alt": "Peppertree Park bocce courts in Tustin, California"
+      }
+    ],
     "sourceUrl": "",
     "documentPages": "13",
     "addressNote": ""
@@ -405,7 +415,12 @@ window.VBC_COURTS = [
     "parkHours": "Daily, sunrise–10 PM",
     "club": "",
     "access": "Listed as public courts; check local schedules and rules before visiting",
-    "photos": [],
+    "photos": [
+      {
+        "src": "assets/courts/cruise-ship-promenade.jpg",
+        "alt": "Cruise Ship Promenade bocce courts at the San Pedro waterfront"
+      }
+    ],
     "sourceUrl": "",
     "documentPages": "15–16",
     "addressNote": ""
@@ -427,7 +442,12 @@ window.VBC_COURTS = [
     "parkHours": "Daily, sunrise–sunset",
     "club": "",
     "access": "Listed as public courts; check local schedules and rules before visiting",
-    "photos": [],
+    "photos": [
+      {
+        "src": "assets/courts/22nd-street-park.jpg",
+        "alt": "22nd Street Park bocce courts in San Pedro, California"
+      }
+    ],
     "sourceUrl": "",
     "documentPages": "16–17",
     "addressNote": ""
