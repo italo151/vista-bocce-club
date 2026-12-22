@@ -1,8 +1,8 @@
 /**
  * Vista Bocce Club court directory — PHOTO REVIEW CANDIDATE.
  * 18 venues / 42 courts transcribed from BOCCE COURTS_261117_181757.docx.
- * 14 submitted user photographs matched by upload filename; no photo geography inferred beyond filenames.
- * 4 venue photos pending. No Riverside venues in source document.
+ * 16 submitted user photographs matched by upload filename; no photo geography inferred beyond filenames.
+ * 2 venue photos pending. No Riverside venues in source document.
  * Source schedules, access, surfaces, and parking fees have NOT been independently verified.
  * Two source address anomalies corrected using City of Vista / City of Encinitas park directories.
  * Map embeds pin geocoded venue addresses and may not mark the precise court entrance.
@@ -290,7 +290,12 @@ window.VBC_COURTS = [
     "parkHours": "Daily, sunrise–sunset",
     "club": "Laguna Niguel Bocce Club",
     "access": "Listed as public courts; check local schedules and rules before visiting",
-    "photos": [],
+    "photos": [
+      {
+        "src": "assets/courts/marina-hills-park.jpg",
+        "alt": "Marina Hills Park bocce courts in Laguna Niguel, California"
+      }
+    ],
     "sourceUrl": "",
     "documentPages": "10–11",
     "addressNote": ""
@@ -312,7 +317,12 @@ window.VBC_COURTS = [
     "parkHours": "Daily, sunrise–sunset",
     "club": "Mission Viejo Bocce Club",
     "access": "Source reports Mission Viejo residents may reserve online. If not reserved, courts are first come, first served for up to 2 hours; verify current policy.",
-    "photos": [],
+    "photos": [
+      {
+        "src": "assets/courts/oso-viejo-community-park.jpg",
+        "alt": "Oso Viejo Community Park bocce courts in Mission Viejo, California"
+      }
+    ],
     "sourceUrl": "",
     "documentPages": "11–12",
     "addressNote": ""
