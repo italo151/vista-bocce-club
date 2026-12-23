@@ -1,8 +1,8 @@
 /**
  * Vista Bocce Club court directory — PHOTO REVIEW CANDIDATE.
  * 18 venues / 42 courts transcribed from BOCCE COURTS_261117_181757.docx.
- * 16 submitted user photographs matched by upload filename; no photo geography inferred beyond filenames.
- * 2 venue photos pending. No Riverside venues in source document.
+ * 17 submitted user photographs matched by upload filename; no photo geography inferred beyond filenames.
+ * 1 venue photo pending. No Riverside venues in source document.
  * Source schedules, access, surfaces, and parking fees have NOT been independently verified.
  * Two source address anomalies corrected using City of Vista / City of Encinitas park directories.
  * Map embeds pin geocoded venue addresses and may not mark the precise court entrance.
@@ -106,7 +106,12 @@ window.VBC_COURTS = [
     "parkHours": "Daily, sunrise–sunset",
     "club": "Poway Bocce Club",
     "access": "Listed as public courts; check local schedules and rules before visiting",
-    "photos": [],
+    "photos": [
+      {
+        "src": "assets/courts/poway-community-park.jpg",
+        "alt": "Poway Community Park bocce courts in Poway, California"
+      }
+    ],
     "sourceUrl": "",
     "documentPages": "4–5",
     "addressNote": ""
