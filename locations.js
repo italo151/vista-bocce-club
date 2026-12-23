@@ -139,7 +139,6 @@
     directions.target = '_blank';
     directions.rel = 'noopener noreferrer';
     actions.append(directions);
-    if (court.documentPages) actions.append(el('span', 'source-pages', 'Source document pages ' + court.documentPages));
     if (court.sourceUrl) {
       const source = el('a', 'source-link', 'Official location information ↗');
       source.href = court.sourceUrl;
